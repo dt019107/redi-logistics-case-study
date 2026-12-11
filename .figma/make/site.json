@@ -1,0 +1,10 @@
+{
+  "description": "Transforms website templates into polished Figma Sites, helping designers quickly create and customize publish-ready web experiences.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

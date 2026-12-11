@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="12.4788" height="140.833" viewBox="0 0 12.4788 140.833" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 178">
+<g id="Checkbox">
+<rect width="12.4788" height="12.4788" rx="2.07981" fill="#3A3A3A"/>
+<path id="Vector" d="M3.63966 5.83089L5.28015 7.65072L8.83918 4.01106" stroke-width="1.0399" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+<line id="Line 1" x1="6.68509" y1="12.4788" x2="6.68509" y2="42.7846" stroke-width="0.891346" stroke="#A7A7A7"/>
+<g id="Checkbox_2">
+<rect y="42.7846" width="12.4788" height="12.4788" rx="2.07981" fill="#3A3A3A"/>
+<path id="Vector_2" d="M3.63966 48.6155L5.28015 50.4353L8.83918 46.7957" stroke-width="1.0399" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+<line id="Line 2" x1="6.68509" y1="55.2634" x2="6.68509" y2="85.5692" stroke-width="0.891346" stroke="#A7A7A7"/>
+<g id="Checkbox_3">
+<rect x="0.259976" y="85.8292" width="11.9589" height="11.9589" rx="1.81983" stroke="#3A3A3A" stroke-width="0.519952"/>
+</g>
+<line id="Line 3" x1="6.68509" y1="98.048" x2="6.68509" y2="128.354" stroke-width="0.891346" stroke="#A7A7A7"/>
+<g id="Checkbox_4">
+<rect y="128.354" width="12.4788" height="12.4788" rx="2.07981" fill="#E0E0E0"/>
+<line id="Line 44" x1="2.74853" y1="134.333" x2="10.0279" y2="134.333" stroke-width="0.519952" stroke="white"/>
+</g>
+</g>
+</svg>

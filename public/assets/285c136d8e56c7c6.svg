@@ -1,0 +1,45 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="9.91352" height="111.881" viewBox="0 0 9.91352 111.881" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 178">
+<g id="Checkbox">
+<g clip-path="url(#clip0_0_43581)">
+<rect width="9.91352" height="9.91352" rx="1.65225" fill="#0560FA"/>
+<path id="Vector" d="M4.08333 6.54167L5.92379 8.58334L9.91667 4.50001" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+</g>
+<line id="Line 1" x1="5.31082" y1="9.91352" x2="5.31081" y2="33.9892" stroke-width="0.708109" stroke="#A7A7A7"/>
+<g id="Checkbox_2">
+<g clip-path="url(#clip1_0_43581)">
+<rect y="33.9892" width="9.91352" height="9.91352" rx="1.65225" fill="#0560FA"/>
+<path id="Vector_2" d="M4.08333 40.5309L5.92379 42.5726L9.91667 38.4892" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+</g>
+<line id="Line 2" x1="5.31082" y1="43.9027" x2="5.31081" y2="67.9784" stroke-width="0.708109" stroke="#A7A7A7"/>
+<g id="Checkbox_3">
+<g clip-path="url(#clip2_0_43581)">
+<rect y="67.9784" width="9.91352" height="9.91352" rx="1.65225" fill="#0560FA"/>
+<path id="Vector_3" d="M4.08333 74.5201L5.92379 76.5618L9.91667 72.4784" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+</g>
+<line id="Line 3" x1="5.31082" y1="77.892" x2="5.31081" y2="101.968" stroke-width="0.708109" stroke="#A7A7A7"/>
+<g id="Checkbox_4">
+<g clip-path="url(#clip3_0_43581)">
+<rect y="101.968" width="9.91352" height="9.91352" rx="1.65225" fill="#0560FA"/>
+<path id="Vector_4" d="M4.08333 108.509L5.92379 110.551L9.91667 106.468" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_43581">
+<rect width="9.91352" height="9.91352" rx="1.65225" fill="white"/>
+</clipPath>
+<clipPath id="clip1_0_43581">
+<rect y="33.9892" width="9.91352" height="9.91352" rx="1.65225" fill="white"/>
+</clipPath>
+<clipPath id="clip2_0_43581">
+<rect y="67.9784" width="9.91352" height="9.91352" rx="1.65225" fill="white"/>
+</clipPath>
+<clipPath id="clip3_0_43581">
+<rect y="101.968" width="9.91352" height="9.91352" rx="1.65225" fill="white"/>
+</clipPath>
+</defs>
+</svg>
